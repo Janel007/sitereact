@@ -1,0 +1,19 @@
+.upgo{
+    height: 65px;
+    width: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    right: 15px;
+    bottom: 15px;
+    opacity: 0.5;
+    filter: brightness(50%);
+}
+
+.upgo:hover{
+    transform: scale(50px);
+    opacity: 100%;
+    filter: brightness(90%);
+    animation: 5s ease-in-out;
+}

@@ -1,0 +1,13 @@
+nav{
+    background-color: #ffffff;
+}
+
+.actives,.nav-link:hover{
+    background-color: #3cb443;
+    border-radius: 10px;
+    color: #030370;
+}
+.nav-link{
+    transition: .5s;
+}
+.actives

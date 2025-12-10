@@ -1,0 +1,30 @@
+.card1{
+    background-image: url("image/Ramadan.jpeg");
+    background-size: cover;
+    background-position: center;
+}
+.card2{
+    background-image: url("image/Paques 1.jpeg");
+    background-size: cover;
+    background-position: center;
+}
+.card3{
+    background-image: url("image/360_F_535849732_mkz4wHgkWyNUAMqVZz5U19z67i7fbPiM.jpg");
+    background-size: cover;
+    background-position: center;
+}
+.card4{
+    background-image: url("image/médaille.jpeg");
+    background-size: cover;
+    background-position: center;
+}
+.card5{
+    background-image: url("image/champagne.jpeg");
+    background-size: cover;
+    background-position: center;
+}
+.card6{
+    background-image: url("image/toplist.jpeg");
+    background-size: cover;
+    background-position: center;
+}

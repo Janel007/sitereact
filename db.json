@@ -1,0 +1,58 @@
+{
+  "users": [
+    {
+      "id": "e4a9",
+      "username": "woryzasa",
+      "email": "lidaxu@mailinator.com",
+      "password": "Pa$$w0rd!"
+    },
+    {
+      "id": "8334",
+      "username": "Loic",
+      "email": "Loic@gmail.com",
+      "password": "1212"
+    },
+    {
+      "id": "83e3",
+      "username": "Loic",
+      "email": "Loic@gmail.com",
+      "password": "1212"
+    },
+    {
+      "id": "b5e8",
+      "username": "loic",
+      "email": "loic@gmail.com",
+      "password": "1212"
+    },
+    {
+      "id": "20a2",
+      "username": "Samuel",
+      "email": "samuel@gmail.com",
+      "password": "789789"
+    },
+    {
+      "id": "4dba",
+      "username": "Samuel",
+      "email": "samuel@gmail.com",
+      "password": "1212"
+    },
+    {
+      "id": "717b",
+      "username": "julie",
+      "email": "julie@gmail.com",
+      "password": "azerty"
+    },
+    {
+      "id": "edd4",
+      "username": "julie",
+      "email": "julie@gmail.com",
+      "password": "azerty"
+    },
+    {
+      "id": "2b77",
+      "username": "jules",
+      "email": "jules@gmail.com",
+      "password": "1234"
+    }
+  ]
+}

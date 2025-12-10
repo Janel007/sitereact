@@ -1,0 +1,199 @@
+div p.ligne1{
+    text-indent: 65px;
+}
+div p.ligne1::first-letter{
+    font-size: 70px;
+    font-family: Cambria;
+    color: #4f4444;
+    font-style: italic;
+}
+
+.beauty{
+    transition: .5s;
+}
+.beauty:hover{
+     transform: scale(1.03);
+ }
+.beauty2{
+    transition: .5s;
+}
+.beauty2:hover{
+    transform: scale(1.07);
+}
+.decalle {
+    margin: 35px 0 20px 0;
+}
+
+@keyframes hoverAnimation {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+}
+
+.hover-element {
+    transition: transform 0.3s ease;
+    animation: hoverAnimation 1.5s infinite;
+}
+
+.hover-element2 {
+    transition: transform 0.3s ease;
+}
+.hover-element2:hover{
+    animation: hoverAnimation 1.5s infinite;
+}
+
+.marge{
+    margin-bottom: 110px;
+}
+
+@keyframes rotateAnimation1 {
+    0%{
+        transform: rotate(0deg);
+    }
+    20%{
+        transform: rotate(0deg);
+    }
+    40%{
+        transform: rotate(0deg);
+    }
+    60%{
+        transform: rotate(0deg);
+    }
+    80%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+
+}
+
+@keyframes rotateAnimation2 {
+    0%{
+        transform: rotate(0deg);
+    }
+    10%{
+        transform: rotate(0deg);
+    }
+    20%{
+        transform: rotate(0deg);
+    }
+    30%{
+        transform: rotate(0deg);
+    }
+    40%{
+        transform: rotate(0deg);
+    }
+    50%{
+        transform: rotate(0deg);
+    }
+    60%{
+        transform: rotate(0deg);
+    }
+    70%{
+        transform: rotate(0deg);
+    }
+    80%{
+        transform: rotate(0deg);
+    }
+    90%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+
+}
+
+@keyframes rotateAnimation3 {
+    0%{
+        transform: rotate(0deg);
+    }
+    5%{
+        transform: rotate(0deg);
+    }
+    10%{
+        transform: rotate(0deg);
+    }
+    15%{
+        transform: rotate(0deg);
+    }
+    20%{
+        transform: rotate(0deg);
+    }
+    25%{
+        transform: rotate(0deg);
+    }
+    30%{
+        transform: rotate(0deg);
+    }
+    35%{
+        transform: rotate(0deg);
+    }
+    40%{
+        transform: rotate(0deg);
+    }
+    45%{
+        transform: rotate(0deg);
+    }
+    50%{
+        transform: rotate(0deg);
+    }
+    55%{
+        transform: rotate(0deg);
+    }
+    60%{
+        transform: rotate(0deg);
+    }
+    65%{
+        transform: rotate(0deg);
+    }
+    70%{
+        transform: rotate(0deg);
+    }
+    75%{
+        transform: rotate(0deg);
+    }
+    80%{
+        transform: rotate(0deg);
+    }
+    85%{
+        transform: rotate(0deg);
+    }
+    90%{
+        transform: rotate(0deg);
+    }
+    95%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+
+}
+
+.rotating-element1{
+    animation: rotateAnimation1 5s reverse infinite;
+}
+.rotating-element2{
+    animation: rotateAnimation2 5s linear infinite;
+}
+.rotating-element3{
+    animation: rotateAnimation3 5s linear infinite;
+}
+
+.image-slider {
+    display: flex;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding: 10px;
+}
+
+.image-slider img {
+    max-height: 100px;
+    margin-right: 10px;
+    object-fit: cover;
+}
